@@ -4,7 +4,7 @@ La **Pansh Merlin** est une aile à caissons fermés de grand allongement conçu
 
 ## Comportement en vol
 
-**Vitesse et cap.** La Merlin vole près du bord de fenêtre, la limite de l’arc que l’aile peut parcourir. Elle conserve de la traction dans cette position avancée, ce qui facilite la remontée au vent. Les essais des 11 et 15 m² font état d’un meilleur cap qu’avec la Kestrel et, sur la 15 m², d’un rayon de virage plus grand. [@mer18][@mer11][@mer15]
+**Vitesse et cap.** La Merlin vole près du bord de fenêtre, la limite de l’arc que l’aile peut parcourir. Elle conserve de la traction dans cette position avancée, ce qui facilite la remontée au vent. Les essais des 11 et 15 m² font état d’un meilleur cap qu’avec la [Kestrel](kestrel.md) et, sur la 15 m², d’un rayon de virage plus grand. [@mer18][@mer11][@mer15]
 
 **Bordé-choqué.** Lorsqu’on pousse la barre, l’aile accélère vers le bord de fenêtre, où la traction diminue. La plage de réglage de la puissance est importante. La baisse de traction peut paraître moins immédiate que sur la Kestrel, surtout dans les rafales. [@tlk][@mer15][@mercompare]
 

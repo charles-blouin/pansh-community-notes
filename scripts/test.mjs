@@ -31,6 +31,7 @@ try {
         if(!f.endsWith('index.html'))assert.equal(await tab.locator('.contents a[href="#discussions"]').count(),1,f)
       }
       const page=f.replace(/^fr-/,'').replace('.html','')
+      if(page==='index')assert.equal(await tab.locator('.topic[href$="kestrel-mixer.html"] small').innerText(),'Kestrel')
       const expected={kestrel:7,'kestrel-mixer':1,'merlin-line':1,'merlin-checks':2,'magnet-span':1}
       assert.equal(await tab.locator('figure.diagram').count(),expected[page]||0,f)
       if(page==='kestrel')for(const n of [6,8,10,12,15,18,21]){

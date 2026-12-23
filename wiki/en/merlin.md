@@ -4,7 +4,7 @@ The **Pansh Merlin** is a high-aspect-ratio closed-cell foil kite designed for s
 
 ## Flight characteristics
 
-**Speed and upwind angle.** The Merlin flies close to the edge of the wind window, the outer limit of the arc the kite can fly. It can maintain pull in this forward position, which helps the rider hold a course close to the wind. Riders on the 11 and 15 m² report stronger upwind performance than on the Kestrel, with a wider turn on the 15 m². [@mer18][@mer11][@mer15]
+**Speed and upwind angle.** The Merlin flies close to the edge of the wind window, the outer limit of the arc the kite can fly. It can maintain pull in this forward position, which helps the rider hold a course close to the wind. Riders on the 11 and 15 m² report stronger upwind performance than on the [Kestrel](kestrel.md), with a wider turn on the 15 m². [@mer18][@mer11][@mer15]
 
 **Depower.** Pushing the bar away lets the kite accelerate towards the edge of the window, where the pull falls. This gives the Merlin a large range of power adjustment. The reduction can feel less immediate than on the Kestrel, especially in gusts. [@tlk][@mer15][@mercompare]
 

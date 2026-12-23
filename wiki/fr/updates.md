@@ -10,6 +10,10 @@ Une évolution du matériel peut expliquer pourquoi deux ailes de même modèle 
 | Connexions supplémentaires au bord de fuite | Les [brides Z](magnet-z.md) sont facultatives. Elles peuvent être livrées séparément dans le sac. [@fbz][@z] |
 | Ligne transversale sous la voûte | La [ligne d’envergure](magnet-span.md) est une modification facultative. L’élastique de l’extrados est une pièce distincte. [@fbs][@elastic] |
 
+## Kestrel
+
+La [Kestrel](kestrel.md) existe en version standard et en version Extreme Light (EL). Pansh propose la version EL en 12, 15, 18 et 21 m² avec un tissu de 30 g/m² sur les deux faces. Sur les plans de bridage d’Alexandre Jumel, **Pkite** désigne la Kestrel et **Ukite** la Hawk. [@kstandard][@kel][@kpost]
+
 ## Merlin
 
 | Repère | Interprétation |

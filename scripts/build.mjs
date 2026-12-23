@@ -91,7 +91,7 @@ for(const lang of ['en','fr']){
       ['merlin-line',t('Experimental','Expérimental')],
       ['magnet-z',t('Animation','Animation')],
       ['magnet-span',t('Size chart','Tableau des tailles')]]
-    const highlights=topics.map(([key,kind])=>`<a class="topic" href="${url(key)}"><small>${key.startsWith('magnet')?'Magnet':'Merlin'}</small><b>${labels[key]}</b><span>${kind}</span>→</a>`).join('')
+    const highlights=topics.map(([key,kind])=>`<a class="topic" href="${url(key)}"><small>${groups.find(([,links])=>key in links)[0]}</small><b>${labels[key]}</b><span>${kind}</span>→</a>`).join('')
     const related = (discussions.pages[id] || []).map(key=>{
       const source=sources[key]
       const [name,summary,nom,resume]=discussions.threads[key]
