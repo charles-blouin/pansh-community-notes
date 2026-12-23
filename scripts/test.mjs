@@ -39,8 +39,14 @@ try {
         assert(await tab.locator('.discussion li a[href^="https://"]').count()>=2,f)
         if(!f.endsWith('index.html'))assert.equal(await tab.locator('.contents a[href="#discussions"]').count(),1,f)
       }
-      if(page==='index')assert.equal(await tab.locator('.topic[href$="kestrel-mixer.html"] small').innerText(),'Kestrel')
-      if(page==='index')assert.equal(await tab.locator('.card[href$="rock.html"]').count(),1)
+      if(page==='index'){
+        assert.equal(await tab.locator('.topic[href$="kestrel-mixer.html"] small').innerText(),'Kestrel')
+        for(const model of ['magnet','kestrel','merlin','rock']){
+          const image=tab.locator(`.card[href$="${model}.html"] img`)
+          assert.equal(await image.getAttribute('src'),model+'.svg')
+          await image.evaluate(img=>img.decode())
+        }
+      }
       if(page==='rock')assert.equal(await tab.locator('article tbody tr').count(),6)
       const expected={kestrel:7,'kestrel-mixer':1,'merlin-line':1,'merlin-checks':2,'magnet-span':1,'rock-bridle':1}
       assert.equal(await tab.locator('figure.diagram').count(),expected[page]||0,f)

@@ -6,6 +6,19 @@ Independent English and French reference for Magnet, Kestrel, Merlin and Rock ow
 
 The photographs and technical drawings named `jumel-*` are by Alexandre Jumel. Individual figures link to the originals in PANSH Kite or LesFoilz. The project does not grant a licence to reuse these images.
 
+## Homepage illustrations / Illustrations de l’accueil
+
+The four SVGs in `assets/` follow the canopy outlines and colours in these references. The viewing angles are rotated to fit the cards. Bridle lines are simplified.
+
+Les quatre dessins SVG reprennent la forme et les couleurs des ailes visibles dans ces images. Les ailes ont été tournées pour cadrer avec les vignettes. Le bridage est schématique.
+
+| Model / Modèle | Reference / Source |
+| --- | --- |
+| Magnet | Alexandre Jumel · [Magnet 8 m²](https://www.youtube.com/watch?v=rXRbAcxVPVQ) · [Video thumbnail / Vignette](https://i.ytimg.com/vi/rXRbAcxVPVQ/hqdefault.jpg) |
+| Kestrel | Pansh Kite Europe · [Kestrel on the beach / Kestrel sur la plage](https://panshkite.fr/3867-large_default/kestrel.jpg) |
+| Merlin | PANSH · [In flight / En vol](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1775762324.jpg) · [Panel layout / Panneaux](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1775796828.jpg) |
+| Rock | PANSH · [Inflated wing and bar / Aile gonflée et barre](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1759517735.jpg) |
+
 ## Local preview / Aperçu local
 
 Use Node.js 22 or newer. From this folder run
