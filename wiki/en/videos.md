@@ -1,15 +1,15 @@
 # Technical videos
 
-Select a timestamp to open the passage on [Alexandre Jumel’s channel](https://www.youtube.com/@jumelalexandre). These topic markers are based on YouTube’s automatic French captions. Check the original footage before interpreting any measurement.
+[Alexandre Jumel’s videos](https://www.youtube.com/@jumelalexandre) cover the bridle and handling of each kite. The time links below follow YouTube’s automatic captions and may be a few seconds off.
 
 ## Magnet 8 m² · 20 November 2024
 
 - [0:33](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=33s) · Bridle layout and the role of the leading edge. [@magvideo]
 - [0:54](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=54s) · Air intakes and mesh. [@magvideo]
-- [4:03](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=243s) · Pulleys on this version. Pansh dates the switch to friction rings to 1 August 2025. [@magnet] [@magvideo]
+- [4:03](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=243s) · Original pulleys, replaced by friction rings on 1 August 2025. [@magnet] [@magvideo]
 - [4:30](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=270s) · Upper-surface elastic and drift. [@elastic]
-- [7:15](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=435s) · Relaunch discussion. [@magvideo]
-- [8:11](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=491s) · Start of the landing discussion. [@magvideo]
+- [7:15](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=435s) · Water relaunch. [@magvideo]
+- [8:11](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=491s) · Landing the Magnet. [@magvideo]
 
 ## Magnet · Water relaunch
 
@@ -34,5 +34,5 @@ Jumel describes the wind in this [relaunch demonstration](https://youtu.be/gB3i8
 - [1:08](https://www.youtube.com/watch?v=1T2tWmTmktk&t=68s) · How the designer interprets a crease in flight. [@mixvideo]
 - [1:23](https://www.youtube.com/watch?v=1T2tWmTmktk&t=83s) · Z tension and bar pressure. [@mixz]
 - [2:39](https://www.youtube.com/watch?v=1T2tWmTmktk&t=159s) · Trade-offs between lift, comfort and handling. [@mixvideo]
-- [2:59](https://www.youtube.com/watch?v=1T2tWmTmktk&t=179s) · Purpose of the centre B stopper. See also the [B stopper](merlin-checks.md). [@fb] [@mixvideo]
-- [3:47](https://www.youtube.com/watch?v=1T2tWmTmktk&t=227s) · Variant that retains the friction ring. The [horizontal line](merlin-line.md) described in December replaces that ring. These are distinct arrangements. [@fb] [@mixvideo]
+- [2:59](https://www.youtube.com/watch?v=1T2tWmTmktk&t=179s) · How the [B stopper](merlin-checks.md) limits pulley travel. [@fb] [@mixvideo]
+- [3:47](https://www.youtube.com/watch?v=1T2tWmTmktk&t=227s) · Adjusting the line through the friction ring. The later [horizontal line](merlin-line.md) replaces the ring. [@fb] [@mixvideo]

@@ -8,10 +8,10 @@ Les repères sont les **connexions supérieures des A et des Z**, à la jonction
 
 {{figure:kcheck}}
 
-Dans la [démonstration de Jumel à 0 min 35](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=35s), les connexions supérieures A et Z sont au même niveau et les lignes du bas sont tendues. La poulie libre et le pigtail principal restent en dehors de la comparaison. À [1 min 07](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=67s), il compare les connexions des B et des C sous tension. Le B trop court correspond au cas présenté dans la vidéo. [@kvid][@kcheck]
+Dans la [démonstration de Jumel](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=35s), les A et les Z sont alignés en haut du mixer, les deux lignes du bas en tension. La troisième poulie et le pigtail principal ne servent pas de repères. [À 1 min 07](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=67s), on voit que le B de cette aile est un peu plus court que le C. [@kvid][@kcheck]
 
 ## Indices en vol
 
-Pour apprécier le réglage relatif des A, B et C, Jumel observe un léger pli entre les A et les B qui disparaît dès que l’on borde un peu. Une pression en barre excessive associée à une perte de cap peut signaler des Z trop courts par rapport aux B et C. Ces observations seules ne permettent pas de chiffrer une correction en centimètres. [@ktrim]
+Jumel prend comme repère un léger pli entre les A et les B qui s’efface dès qu’on borde un peu. Si la barre est lourde et que l’aile remonte moins bien au vent, les Z sont peut-être trop courts par rapport aux B et aux C. Ces indices ne suffisent pas à chiffrer la correction. [@ktrim]
 
-Les [plans de bridage de la Kestrel](kestrel.md) détaillent les ramifications propres à chaque taille. Le contrôle du mixer compare uniquement les rangées à leur jonction avec le mixer. [@kpost][@kcheck]
+Le contrôle s’arrête à la jonction du mixer et du bridage. Les [longueurs des brides](kestrel.md) dépendent de la taille de l’aile. [@kpost][@kcheck]

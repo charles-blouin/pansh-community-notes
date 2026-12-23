@@ -8,10 +8,10 @@ The reference points are the **upper A and Z connections**, where the bridle mee
 
 {{figure:kcheck}}
 
-In [Jumel’s demonstration at 0:35](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=35s), the upper A and Z connections are level, with tension on the lower lines. The free pulley and main pigtail are outside the comparison. At [1:07](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=67s), he compares the B and C connections under tension. The short B line shown is specific to that example. [@kvid][@kcheck]
+In [Jumel’s mixer check](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=35s), the upper ends of A and Z line up under tension. The floating pulley and main pigtail hang free. [At 1:07](https://www.youtube.com/watch?v=YzXD0UzPFyE&t=67s), the B connection on the kite in the video falls short of C. [@kvid][@kcheck]
 
 ## Signs in flight
 
-Jumel describes a slight crease between A and B that disappears as the bar comes in as a visual cue for the relative trim of A, B and C. Excessive bar pressure combined with poorer upwind performance can indicate Z lines that are too short relative to B and C. These observations alone do not establish a correction in centimetres. [@ktrim]
+Jumel looks for a slight crease between A and B that smooths out as soon as the rider sheets in a little. A heavy bar and a loss of upwind angle together can indicate that Z is too short relative to B and C. Neither symptom gives a precise adjustment in centimetres. [@ktrim]
 
-The [Kestrel bridle plans](kestrel.md) show individual branches for each size. The mixer check only compares the rows at their junction with the mixer. [@kpost][@kcheck]
+The [individual bridle lengths](kestrel.md) vary by size. The mixer check stops at the junction with the bridle. [@kpost][@kcheck]

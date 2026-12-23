@@ -2,29 +2,29 @@
 
 The **Pansh Magnet** is a lightweight kite used for freeriding, hydrofoiling and wave riding. [@magdrift][@span8] Its low aspect ratio (3.7) gives it a short, broad wing that inflates in the wind and turns quickly. [@magchart][@magdesign]
 
-The Magnet is known for its **drift**. When a rider surfs a wave towards the kite, it can float downwind with very little tension in the lines. In very light wind, however, the kite can be difficult to relaunch from the water. [@tlk][@magdrift][@magdesign]
+The Magnet **drifts** well. When a rider surfs towards it, the kite can float downwind even as the lines go slack. In very light wind it can be difficult to relaunch from the water. [@tlk][@magdrift][@magdesign]
 
 ## Flight characteristics
 
-**Drift and power.** The Magnet can stay aloft in a lull yet produce little pull for a water start. The smaller sizes generate power by flying quickly through the wind window. The larger sizes give less feedback at the bar until they pick up speed. [@power][@z]
+In a lull the Magnet can stay in the air without pulling hard enough for a water start. Small Magnets build power on a fast sweep across the wind window. On the larger sizes, the rider feels little through the bar until the kite picks up speed. [@power][@z]
 
-**Water relaunch.** Wind close to the water can be much lighter than at flying height. With the leading edge down, the standard rear lines act mainly on the tips, making it difficult to lift the kite backwards. The optional [Z bridles](magnet-z.md) give the rear lines more control over the trailing edge. [@magdesign][@z][@fbz]
+Wind close to the water can be much lighter than at flying height. With the leading edge down, the standard rear lines act mainly on the tips, making it difficult to lift the kite backwards. The optional [Z bridles](magnet-z.md) give the rear lines more control over the trailing edge. [@magdesign][@z][@fbz]
 
 ## Wing and bridle
 
 Three air inlets inflate the leading edge and the ribs extending back from it. The front bridle supports the leading edge and the steering lines connect near the tips. [@magvideo][@magnet] Designer Alexandre Jumel aimed to reproduce the steering feel of an inflatable kite while eliminating the need for a pump. [@magorigin][@magdesign]
 
-An elastic cord across the upper surface helps the wing keep its shape when lightly loaded. More tension favours drift but increases drag. This elastic is separate from the optional [span line](magnet-span.md) below the wing. [@elastic][@z][@fbs]
+An elastic cord across the upper surface helps the wing keep its shape when lightly loaded. More tension favours drift but increases drag. The optional [span line](magnet-span.md) runs underneath the wing and limits how far the arch can flatten. [@elastic][@z][@fbs]
 
 ## Bar and front lines
 
 A **high Y** brings the front lines together closer to the kite. This makes steering more responsive and the wing more stable, at the cost of greater bar pressure. With a **low V**, the front lines run separately almost to the bar. The kite gives finer control over pull but is more prone to flying backwards when sheeted in. [@split][@magnet]
 
-The **9–15 m** figure in Pansh’s description is the approximate distance **from the kite to the split**. The smaller wings use a split nearer the kite. Total flying-line length is a separate measurement. [@magnet][@split]
+Pansh measures the **9–15 m** from the kite to the front-line split. On smaller sizes the split sits closer to the wing. [@magnet][@split]
 
 ## Dimensions
 
-All nine sizes have **19 cells** and an **aspect ratio of 3.7**. Projected area is the area the curved wing presents when viewed from below. On the 8 m² model it is 6.16 m². Pansh lists the weight of this size as under 1 kg. [@magchart][@magnet][@eum]
+All nine sizes have **19 cells** and an **aspect ratio of 3.7**. The 8 m² weighs under 1 kg according to Pansh. Seen from below, its curved canopy covers 6.16 m², the projected area. [@magchart][@magnet][@eum]
 
 | Size (m²) | Span (m) | Projected area (m²) | Source |
 |---|---|---|---|

@@ -1,10 +1,10 @@
 # Brides Z
 
-Les **brides Z** relient les arrières de la [Magnet](magnet.md) à des points supplémentaires du bord de fuite. Elles augmentent la traction par vent faible et facilitent le redécollage en marche arrière. L’aile d’origine vole sans ces brides. [@magnet][@fbz]
+Les **brides Z** facultatives répartissent la traction des arrières de la [Magnet](magnet.md) le long du bord de fuite. Elles donnent plus de puissance en bas de plage et facilitent le redécollage en marche arrière. [@magnet][@fbz]
 
 ## Redécollage en marche arrière
 
-Lorsque le bord d’attaque repose sur l’eau, les arrières de la Magnet d’origine tirent principalement sur les oreilles. Les ramifications des Z répartissent cet effort sur le bord de fuite et permettent à l’aile de monter en marche arrière. Le vent au ras de l’eau et l’eau qui alourdit la voilure influencent aussi le redécollage. [@z][@magdesign][@power]
+Quand la Magnet tombe sur le bord d’attaque, les arrières d’origine tirent surtout sur les oreilles. Avec les Z, une plus grande partie du bord de fuite se soulève. Une voile alourdie par l’eau ou un vent très faible en surface peuvent encore gêner le redécollage. [@z][@magdesign][@power]
 
 ## Effets sur le pilotage
 
@@ -19,4 +19,4 @@ Jumel préfère les Z sur les surfaces supérieures à 8 m². Les petites Magnet
 
 {{gif}}
 
-L’animation montre où les ramifications supplémentaires rejoignent le bord de fuite. La [ligne d’envergure](magnet-span.md) traverse l’aile plus en avant et remplit une autre fonction. Les deux options peuvent coexister sur la même aile. [@diagram][@fz]
+L’animation montre les points d’attache supplémentaires du bord de fuite. La [ligne d’envergure](magnet-span.md) peut rester en place plus en avant, sous la voûte. [@diagram][@fz]

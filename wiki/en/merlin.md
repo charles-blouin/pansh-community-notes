@@ -1,24 +1,26 @@
 # Merlin
 
-The **Pansh Merlin** is a high-aspect-ratio closed-cell foil kite designed for speed, upwind sailing and jumping. Its long, narrow wing develops strong pull as it accelerates. It suits riders who keep the kite moving, particularly on a hydrofoil or twin-tip. It drifts less readily than the [Magnet](magnet.md) when the rider turns downwind. [@merlin][@tlk][@mer11]
+The **Pansh Merlin** is a high-aspect-ratio, closed-cell foil kite for fast upwind riding and jumping. On a hydrofoil or twin-tip, it builds pull as it picks up speed. It needs more attention than the [Magnet](magnet.md) when the rider turns downwind and the lines go slack. [@merlin][@tlk][@mer11]
 
 ## Flight characteristics
 
-**Speed and upwind angle.** The Merlin flies close to the edge of the wind window, the outer limit of the arc the kite can fly. It can maintain pull in this forward position, which helps the rider hold a course close to the wind. Riders on the 11 and 15 m² report stronger upwind performance than on the [Kestrel](kestrel.md), with a wider turn on the 15 m². [@mer18][@mer11][@mer15]
+The Merlin still pulls near the edge of the wind window, which helps the rider hold a tight upwind course. [@mer18] Riders who compared the 11 and 15 m² models with the [Kestrel](kestrel.md) found that the Merlin pointed higher. The 15 m² also turned in a wider arc. [@mer11][@mer15]
 
-**Depower.** Pushing the bar away lets the kite accelerate towards the edge of the window, where the pull falls. This gives the Merlin a large range of power adjustment. The reduction can feel less immediate than on the Kestrel, especially in gusts. [@tlk][@mer15][@mercompare]
+Sheeting out sends the Merlin towards the edge of the window. The pull drops considerably as the kite moves forward, though in gusts the rider may feel a delay compared with the Kestrel. [@tlk][@mer15][@mercompare]
 
-**Light wind.** Staying overhead in a lull and following a rider downwind are different demands. The Merlin can remain aloft in light air, but a sudden loss of line tension can let it surge forward and then collapse. This distinction matters in waves and during downwind turns on a hydrofoil. [@tlk][@mer11][@mer18]
+In a lull the Merlin can stay overhead. In a downwind foil turn or on a wave, the rider can catch up with the kite. If the lines suddenly go slack, the wing may surge forward and fold. [@tlk][@mer11][@mer18]
 
 ## Wing and bridle
 
 Seven inlets feed 53 closed cells. Stiff rods reinforce the leading edge, while short ribs between the main ribs reduce bulging along the trailing edge. The canopy uses 30 g/m² nylon with separate spanwise reinforcements. [@merlin][@eu]
 
-The **mixer** changes the relative lengths of the bridle rows as the bar moves. An inverted pulley allows the centre B lines to move relative to the other B lines. Together with a friction ring near each tip, this lets the wing twist in a turn even with the bar pushed away. [@mertwist][@tlk]
+The [mixer](merlin-mixer.md) changes the relative lengths of the bridle rows as the bar moves. An inverted pulley lets the centre B lines move independently of the outer Bs. Together with a friction ring near each tip, it allows the wing to twist through a turn even when sheeted out. [@mertwist][@tlk]
 
-- [Mixer and trim](merlin-mixer.md) covers how the B lines affect the profile and how the Z lines affect bar pressure. [@mixvideo]
-- [Front pigtail and B stopper](merlin-checks.md) covers bar reach and the limit on pulley travel. [@fb]
-- [Horizontal line](merlin-line.md) describes the experimental replacement for the wingtip ring. [@horizontal][@fb]
+## Bridle adjustments
+
+The B lines shape the profile, while the Z lines control how hard the bar pulls. [@mixvideo] The [front pigtail](merlin-checks.md) sets where the rider feels power along the bar’s travel. A stopper on the inverted B pulley limits how far the two groups of B lines can move apart. [@fb]
+
+On the 7 and 9 m², Jumel also tested a [horizontal line](merlin-line.md) in place of the wingtip ring. [@horizontal][@fb]
 
 ## Dimensions and bar width
 
@@ -35,4 +37,4 @@ The aspect ratio is **6.75** across all eight sizes. The bridle geometry varies 
 | 21 | 11.91 | 16.9 | 60–65 | [@merchart] |
 | 25 | 12.86 | 18.2 | 65 | [@merchart] |
 
-The bar widths above are Pansh’s figures. The manufacturer specifies four flying lines, recommends a length of 22 m and lists a minimum strength rating of 250 kg per line. These specifications apply to the lines between the bar and the kite. [@merchart][@merlin]
+Pansh lists the bar widths above for a four-line setup and recommends 22 m flying lines rated at least 250 kg each. [@merchart][@merlin]

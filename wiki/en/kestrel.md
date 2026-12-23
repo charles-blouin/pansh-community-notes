@@ -4,9 +4,9 @@ The **Pansh Kestrel** is a high-aspect-ratio foil kite for freeriding, jumping, 
 
 ## Flight characteristics
 
-**Power and glide.** The Kestrel can generate pull while parked in one part of the wind window. Pulling the bar in accelerates the wing. Riders comparing the 15 m² Kestrel and [Merlin](merlin.md) describe a more immediate reduction in pull on the Kestrel when they push the bar away. The Merlin travels farther forward and points higher upwind. [@kstandard][@tlk][@mer15]
+The Kestrel pulls steadily when parked and accelerates as the rider sheets in. [@kstandard][@tlk] In a comparison of the 15 m² models, the Kestrel shed power sooner when sheeted out. The [Merlin](merlin.md) flew farther forward and pointed higher upwind. [@mer15]
 
-**Drift.** With the bar out, the Kestrel produces enough drag to follow a rider turning downwind. This helps in carving turns on a hydrofoil. In very light wind it can be harder to keep overhead than either the [Magnet](magnet.md) or the Merlin. [@tlk]
+Even with the bar out, the Kestrel has enough drag to drift downwind through a carving turn on a hydrofoil. In very light air it takes more work to keep it overhead than a [Magnet](magnet.md) or Merlin. [@tlk]
 
 ## Wing and bridle
 
@@ -16,7 +16,7 @@ The [mixer](kestrel-mixer.md) has three pulleys on each side. The Z lines branch
 
 ## Dimensions and fabric
 
-The standard Kestrel comes in seven sizes. The **Extreme Light (EL)** version uses 30 g/m² fabric on both surfaces. The weights below are Pansh’s reference figures for the EL only. A dash means the EL listing gives no weight for that size. [@kchart][@kel]
+Pansh offers seven sizes in the standard fabric. The four **Extreme Light (EL)** sizes use 30 g/m² fabric on both surfaces. The weights in the table apply only to the EL. [@kchart][@kel]
 
 | Size (m²) | Span (m) | Projected area (m²) | EL (kg) | Source |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ The standard Kestrel comes in seven sizes. The **Extreme Light (EL)** version us
 
 ## Bridle plans by size
 
-Alexandre Jumel labels the Kestrel **Pkite** and the Hawk **Ukite**. Manufacturing and pre-stretching can cause differences between the drawings and an individual bridle. The [mixer check](kestrel-mixer.md) compares the positions of the rows where they meet the mixer. [@kpost][@kcheck]
+In Alexandre Jumel’s drawings, **Pkite** means Kestrel and **Ukite** means Hawk. Actual lengths can vary slightly with manufacturing and pre-stretching. [@kpost] For a [mixer check](kestrel-mixer.md), the reference points are the upper ends of A and Z. [@kcheck]
 
 {{figure:k6}}
 

@@ -4,9 +4,9 @@ La **Pansh Kestrel** est une aile à caissons de grand allongement destinée au 
 
 ## Comportement en vol
 
-**Traction et plané.** La Kestrel peut tracter sans que le pilote ait à la faire parcourir la fenêtre de vol. Elle accélère quand on borde. En comparant les Kestrel et [Merlin](merlin.md) de 15 m², les pratiquants décrivent une baisse de traction plus immédiate sur la Kestrel quand on choque. La Merlin va plus loin en bord de fenêtre et remonte mieux au vent. [@kstandard][@tlk][@mer15]
+La Kestrel tracte même calée dans la fenêtre et accélère quand on borde. [@kstandard][@tlk] Lors d’un essai comparatif en 15 m², la Kestrel a réagi plus vite quand le pilote a choqué. La [Merlin](merlin.md) allait plus loin en bord de fenêtre et remontait mieux au vent. [@mer15]
 
-**Drift.** Barre poussée, la Kestrel garde assez de traînée pour suivre le pratiquant qui vire sous le vent. Cette dérive facilite les courbes en foil. Par vent très faible, elle peut toutefois être plus difficile à maintenir en l’air que la [Magnet](magnet.md) ou la Merlin. [@tlk]
+Barre choquée, la Kestrel conserve assez de traînée pour suivre le pilote dans une courbe sous le vent en foil. Dans le très petit temps, elle demande davantage de travail pour rester en l’air que la [Magnet](magnet.md) ou la Merlin. [@tlk]
 
 ## Structure et bridage
 
@@ -16,7 +16,7 @@ Le [mixer](kestrel-mixer.md) comporte trois poulies de chaque côté. Les brides
 
 ## Dimensions et tissu
 
-La Kestrel standard existe en sept tailles. La version **Extreme Light (EL)** emploie un tissu de 30 g/m² à l’extrados et à l’intrados. Les poids de référence de Pansh concernent uniquement la version EL. Un tiret indique que la fiche EL ne donne aucun poids pour cette taille. [@kchart][@kel]
+Pansh propose sept tailles en tissu standard. Les quatre tailles **Extreme Light (EL)** ont un extrados et un intrados de 30 g/m². Seule la version EL figure dans la colonne des poids. [@kchart][@kel]
 
 | Taille (m²) | Envergure (m) | Surface projetée (m²) | EL (kg) | Source |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ La Kestrel standard existe en sept tailles. La version **Extreme Light (EL)** em
 
 ## Plans de bridage par taille
 
-Alexandre Jumel désigne la Kestrel par **Pkite** et la Hawk par **Ukite**. La fabrication et le préétirage peuvent expliquer des écarts entre les plans et les mesures sur une aile. Le [contrôle du mixer](kestrel-mixer.md) compare la position des rangées à leur jonction avec le mixer. [@kpost][@kcheck]
+Sur les plans d’Alexandre Jumel, **Pkite** désigne la Kestrel et **Ukite** la Hawk. La fabrication et le préétirage des brides peuvent expliquer un écart entre les cotes du plan et les longueurs mesurées. [@kpost] Pour le [contrôle du mixer](kestrel-mixer.md), les repères sont les extrémités supérieures des A et des Z. [@kcheck]
 
 {{figure:k6}}
 

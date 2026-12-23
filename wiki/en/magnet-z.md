@@ -1,10 +1,10 @@
 # Z bridles
 
-The **Z bridles** connect the [Magnet’s](magnet.md) rear lines to additional points on the trailing edge. They increase pull in light wind and make reverse relaunch easier. The standard kite can fly without them. [@magnet][@fbz]
+The optional **Z bridles** spread the pull of the [Magnet’s](magnet.md) rear lines along the trailing edge. They give the kite more low-end power and make it easier to relaunch backwards. [@magnet][@fbz]
 
 ## Reverse relaunch
 
-With the leading edge on the water, the rear lines of the standard Magnet pull mainly on the wingtips. The Z branches spread that pull along the trailing edge, allowing the wing to rise backwards. Wind speed at the surface and water on the canopy still affect the outcome. [@z][@magdesign][@power]
+When the Magnet lands leading edge down, the standard rear lines pull mainly on the tips. With the Z lines fitted, more of the trailing edge lifts clear of the water. A wet canopy or very little wind at the surface can still make the kite hard to lift. [@z][@magdesign][@power]
 
 ## Handling trade-offs
 
@@ -19,4 +19,4 @@ Jumel favours the Z option on sizes above 8 m². Smaller Magnets generate more o
 
 {{gif}}
 
-The animation shows where the extra branches meet the trailing edge. The [span line](magnet-span.md) crosses the wing farther forward and serves a different purpose. Both options can be present on the same kite. [@diagram][@fz]
+The animation shows the extra connections along the trailing edge. The [span line](magnet-span.md) can stay in place farther forward under the arch. [@diagram][@fz]

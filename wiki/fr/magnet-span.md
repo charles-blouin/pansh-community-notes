@@ -1,22 +1,22 @@
 # Ligne d’envergure
 
-La **ligne d’envergure** est une ligne facultative qui traverse la [Magnet](magnet.md) sous la voûte. Elle limite l’aplatissement de l’aile quand les lignes de vol se détendent. Elle s’utilise avec un réglage plus lâche des petites ramifications du bridage avant appelées A’3. [@fbs][@span][@spanmeasure]
+La **ligne d’envergure** relie les deux côtés de la [Magnet](magnet.md) sous la voûte. Elle limite l’aplatissement de l’aile quand les lignes de vol se détendent. [@fbs][@span][@spanmeasure]
 
 ## Effet sur la voûte
 
-Les deux éléments de la modification jouent des rôles différents. Relâcher les A’3 rend l’aile plus vive mais peut laisser la voûte s’aplatir puis s’inverser. La ligne d’envergure limite ce mouvement. En vol normal, elle reste peu tendue, ce qui lui permet de retenir la voûte sans la déformer. [@fz][@z][@spanmeasure]
+En allongeant les petites brides avant repérées A’3, on gagne en réactivité. Avec ce jeu supplémentaire, la voûte peut s’aplatir au point de s’inverser. La ligne d’envergure se tend quand les oreilles s’écartent. En vol normal, elle reste peu chargée. [@fz][@z][@spanmeasure]
 
-Ce montage a été développé pour une barre sans Y haut. Il est compatible avec les [brides Z facultatives](magnet-z.md), qui agissent sur le bord de fuite. L’élastique de l’extrados est une pièce distincte. [@fy][@fz][@elastic]
+Jumel a conçu ce montage pour les barres sans Y haut. Il reste compatible avec les [brides Z](magnet-z.md) du bord de fuite. L’élastique, lui, passe sur l’extrados. [@fy][@fz][@elastic]
 
 {{figure:spanpic}}
 
 ## Comportement observé
 
-Sur la 8 m² dans les vagues, un pratiquant décrit des virages plus rapides et un meilleur contrôle quand le vent monte. Lors d’un essai comparatif de deux 6 m², l’un des pilotes a trouvé l’aile modifiée plus vive et plus stable, tandis que l’autre a senti peu de différence. Les longueurs de lignes des deux barres pouvaient aussi différer. [@span][@span8][@span6]
+Dans les vagues, un pilote a trouvé la 8 m² modifiée plus vive en virage et plus facile à tenir quand le vent montait. [@span][@span8] Deux pilotes ont comparé leurs 6 m² côte à côte. L’un a trouvé l’aile modifiée plus vive et plus stable, l’autre a senti peu de différence. Les deux barres n’avaient peut-être pas les mêmes longueurs de lignes. [@span6]
 
 ## Longueurs par taille
 
-Le [schéma du concepteur](https://www.facebook.com/photo/?fbid=10165113119872840&set=gm.10164013475634737) indique les points de fixation et huit longueurs. Il ne précise pas la longueur à réserver aux nœuds ou aux épissures. [@spanpic]
+Le schéma de Jumel donne huit longueurs sans préciser la marge à prévoir pour les nœuds ou les épissures. [@spanpic]
 
 | Magnet (m²) | Ligne indiquée sur le schéma | Source |
 |---|---|---|
@@ -29,4 +29,4 @@ Le [schéma du concepteur](https://www.facebook.com/photo/?fbid=1016511311987284
 | 12 | 337 cm | [@spanpic] |
 | 18 | 412 cm | [@spanpic] |
 
-**15 m².** Cette taille est absente du schéma du concepteur. Un tableau distinct sur LesFoilz donne **3 765 mm** par application d’une formule communautaire. Cette estimation reste sans longueur de coupe confirmée ni mesure indépendante pour la 15 m² dans ces sources. [@spanpic][@spanformula][@spanmeasure]
+**15 m².** Le schéma de Jumel ne couvre pas cette taille. Sur LesFoilz, les participants ont estimé la longueur à **3 765 mm** par extrapolation. La longueur de coupe reste à confirmer. [@spanpic][@spanformula][@spanmeasure]
