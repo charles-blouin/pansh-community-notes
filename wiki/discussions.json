@@ -1,0 +1,186 @@
+{
+  "pages": {
+    "kestrel":["tlk","mer15","kpost"],
+    "kestrel-mixer":["kcheck","ktrim","kpost"],
+    "index": [
+      "tlk",
+      "split",
+      "merstab"
+    ],
+    "magnet": [
+      "magdrift",
+      "magorigin",
+      "split",
+      "magdesign"
+    ],
+    "merlin": [
+      "mer11",
+      "mer15",
+      "merbar",
+      "kite"
+    ],
+    "magnet-z": [
+      "fbz",
+      "m12",
+      "power"
+    ],
+    "magnet-span": [
+      "span6",
+      "span8",
+      "spanmeasure",
+      "fz"
+    ],
+    "merlin-checks": [
+      "nine",
+      "merstab"
+    ],
+    "merlin-line": [
+      "fb",
+      "dyneema"
+    ],
+    "merlin-mixer": [
+      "merz",
+      "merstab",
+      "mer11"
+    ],
+    "updates": [
+      "nine",
+      "merz"
+    ],
+    "videos": [
+      "magdesign",
+      "fb"
+    ]
+  },
+  "threads": {
+    "kpost":["Kestrel and Hawk bridle plans","Jumel explains the model names and why measured lines can differ from the drawings.","Plans de bridage Kestrel et Hawk","Jumel précise les noms des modèles et les raisons des écarts entre mesures et plans."],
+    "kcheck":["Which ends should line up?","The designer illustrates the mixer reference points and the role of the floating pulley.","Quelles extrémités aligner ?","Le concepteur illustre les repères du mixer et le rôle de la poulie libre."],
+    "ktrim":["Reading the crease in flight","How canopy shape, bar pressure and upwind angle help distinguish B and Z trim issues.","Lire le pli en vol","Forme du profil, pression en barre et cap donnent des indices sur le réglage des B et des Z."],
+    "magorigin": [
+      "Why the Magnet has so few bridle lines",
+      "Alexandre Jumel explains how he combined steering like an inflatable kite’s with a wing that fills in the wind.",
+      "Pourquoi la Magnet a si peu de brides",
+      "Alexandre Jumel explique comment il a retrouvé le pilotage d’une aile à boudins sur une aile qui se gonfle au vent."
+    ],
+    "split": [
+      "High Y or low V?",
+      "Where the split is measured and why its position changes bar pressure.",
+      "Y haut ou V bas ?",
+      "Le point de mesure de la jonction et son effet sur la pression en barre."
+    ],
+    "power": [
+      "Why can a kite fly but fail to relaunch?",
+      "A comparison of small and large Magnets in light wind.",
+      "Pourquoi une aile qui vole ne redécolle-t-elle pas toujours ?",
+      "Les différences entre petites et grandes Magnet par vent faible."
+    ],
+    "magdrift": [
+      "10 m² on a foil and a twin-tip",
+      "A rider compares drift with slack lines and one-handed steering on a toeside tack.",
+      "10 m² en foil et en twintip",
+      "Un retour sur le drift lignes détendues et le pilotage à une main en toeside."
+    ],
+    "magdesign": [
+      "The upper-surface elastic",
+      "How the profile changes when line tension falls.",
+      "L’élastique de l’extrados",
+      "Comment le profil évolue quand les lignes se détendent."
+    ],
+    "m12": [
+      "12 m² with Z lines",
+      "A land test with 17 m lines, including the limits of the wind reading.",
+      "12 m² avec les Z",
+      "Un essai à terre en lignes de 17 m et les limites de la mesure du vent."
+    ],
+    "fbz": [
+      "Z bridle layout",
+      "The original animation and questions about the extra connections.",
+      "Montage des brides Z",
+      "L’animation d’origine et les questions sur les raccords supplémentaires."
+    ],
+    "fz": [
+      "Z lines with a span line",
+      "Which parts of the two modifications can coexist.",
+      "Brides Z et ligne d’envergure",
+      "Les éléments des deux montages qui peuvent coexister."
+    ],
+    "span6": [
+      "Two 6 m² Magnets side by side",
+      "Two riders disagree on how much the span line changes the kite. Their flying lines also differ.",
+      "Deux Magnet 6 m² côte à côte",
+      "Les avis divergent sur l’effet du montage. Les longueurs de lignes diffèrent aussi."
+    ],
+    "span8": [
+      "An 8 m² in waves",
+      "Steering, vibration and upwind control in variable wind.",
+      "Une 8 m² dans les vagues",
+      "Pilotage, vibrations et contrôle au près dans un vent changeant."
+    ],
+    "spanmeasure": [
+      "Where the size table comes from",
+      "Community estimates, attachment points and tension under load.",
+      "Origine du tableau des tailles",
+      "Estimations communautaires, points de fixation et tension en vol."
+    ],
+    "tlk": [
+      "Magnet, Kestrel or Merlin?",
+      "Jumel compares drift, speed and behaviour in gusts.",
+      "Magnet, Kestrel ou Merlin ?",
+      "Jumel compare le drift, la vitesse et le comportement en rafales."
+    ],
+    "mer11": [
+      "11 m² through a turn",
+      "A rider compares power delivery and drift with the Kestrel.",
+      "La 11 m² en virage",
+      "Un pratiquant compare la traction en virage et le drift avec la Kestrel."
+    ],
+    "mer15": [
+      "15 m² on foil and twin-tip",
+      "Why a wide depower range can still feel less immediate.",
+      "15 m² en foil et en twintip",
+      "Pourquoi une grande plage de depower peut sembler moins immédiate."
+    ],
+    "merbar": [
+      "Bar width on the 15 m²",
+      "Riders compare available bars with the designer’s view on 55 cm.",
+      "Largeur de barre sur la 15 m²",
+      "Les barres utilisées et l’avis du concepteur sur une largeur de 55 cm."
+    ],
+    "merstab": [
+      "Stability at the zenith",
+      "A discussion of B travel, front connections and the ability to stall the kite.",
+      "Stabilité au zénith",
+      "Course des B, connexions avant et possibilité de faire reculer l’aile."
+    ],
+    "merz": [
+      "Early Z settings",
+      "An 11 m² owner report and the designer’s comment on brake tension.",
+      "Réglage initial des Z",
+      "Un retour sur la 11 m² et la précision du concepteur sur la tension des freins."
+    ],
+    "nine": [
+      "A 9 m² with one front knot",
+      "An owner’s photograph and the reply about bar reach.",
+      "Une 9 m² avec un seul nœud avant",
+      "La photo du propriétaire et la réponse sur la position de barre."
+    ],
+    "dyneema": [
+      "Which line uses 1 mm Dyneema?",
+      "The designer identifies the specific optional component.",
+      "Quelle bride utilise du Dyneema de 1 mm ?",
+      "Le concepteur précise à quelle option s’applique ce diamètre."
+    ],
+    "fb": [
+      "Three different Merlin changes",
+      "The original diagrams distinguish the front connection, pulley stop and wingtip line.",
+      "Trois changements sur la Merlin",
+      "Les schémas distinguent la connexion avant, la butée et la ligne d’oreille."
+    ],
+    "kite": [
+      "Why does the bridle change with size?",
+      "The influence of flying-line angle and bridle stretch.",
+      "Pourquoi le bridage varie-t-il avec la taille ?",
+      "L’influence de l’angle des lignes de vol et de l’allongement des brides."
+    ]
+  }
+}

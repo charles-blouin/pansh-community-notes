@@ -1,0 +1,5 @@
+- [ ] Source and date beside each technical claim / Source et date pour chaque donnée technique
+- [ ] English and French agree / Versions anglaise et française cohérentes
+- [ ] Sizes, versions, units and uncertainty identified / Tailles, versions, unités et incertitudes précisées
+- [ ] Clear rights to any added media / Droits de diffusion des médias vérifiés
+- [ ] `npm test`

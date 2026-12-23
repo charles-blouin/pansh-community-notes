@@ -1,0 +1,30 @@
+{
+  "kcheck": {"width":556,"height":315,"en":["The upper A and Z connections align first. The two lower lines are tensioned and the upper B and C connections compared.","Jumel’s mixer check, read from left to right. The lower ends may sit at different heights."],"fr":["Alignement des A et Z en haut, mise en tension des deux lignes du bas et comparaison des B et C en haut.","Contrôle du mixer selon Jumel, de gauche à droite. Les extrémités du bas peuvent être décalées."]},
+  "k6": {"width":1879,"height":913,"size":6,"en":["Pkite 6 m² bridle branches and individual line lengths.","Kestrel 6 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 6 m².","Kestrel 6 m² · Plan de bridage"]},
+  "k8": {"width":1839,"height":791,"size":8,"en":["Pkite 8 m² bridle branches and individual line lengths.","Kestrel 8 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 8 m².","Kestrel 8 m² · Plan de bridage"]},
+  "k10": {"width":1859,"height":804,"size":10,"en":["Pkite 10 m² bridle branches and individual line lengths.","Kestrel 10 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 10 m².","Kestrel 10 m² · Plan de bridage"]},
+  "k12": {"width":1833,"height":818,"size":12,"en":["Pkite 12 m² bridle branches and individual line lengths.","Kestrel 12 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 12 m².","Kestrel 12 m² · Plan de bridage"]},
+  "k15": {"width":1838,"height":788,"size":15,"en":["Pkite 15 m² bridle branches and individual line lengths.","Kestrel 15 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 15 m².","Kestrel 15 m² · Plan de bridage"]},
+  "k18": {"width":1854,"height":765,"size":18,"en":["Pkite 18 m² bridle branches and individual line lengths.","Kestrel 18 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 18 m².","Kestrel 18 m² · Plan de bridage"]},
+  "k21": {"width":1837,"height":782,"size":21,"en":["Pkite 21 m² bridle branches and individual line lengths.","Kestrel 21 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 21 m².","Kestrel 21 m² · Plan de bridage"]},
+  "front": {
+    "width":400, "height":387,
+    "en":["Merlin front pigtail with one connection crossed out on the left and two knots on the right.","The two knots on the right give the rider a choice of bar reach. The drawing shows no units."],
+    "fr":["Pigtail avant de la Merlin avec un raccord barré à gauche et deux nœuds à droite.","Les deux nœuds de droite permettent de choisir la position de barre. Le dessin ne précise pas les unités."]
+  },
+  "stop": {
+    "width":205, "height":400,
+    "en":["Inverted pulley with the centre B branch in pink on the left, other B lines in yellow on the right and an arrow at the stopper.","The turquoise arrow marks the stopper beside the pulley. Each coloured branch has separate labels for 7–15 m² and 18–25 m²."],
+    "fr":["Poulie inversée avec les B centraux en rose à gauche, les autres B en jaune à droite et une flèche sur la butée.","La flèche turquoise indique la butée près de la poulie. Chaque branche porte des cotes distinctes pour les 7 à 15 m² et les 18 à 25 m²."]
+  },
+  "horizontal": {
+    "width":378, "height":363,
+    "en":["Merlin wingtip with a yellow line linking two circled points below the outer cells.","The yellow line connects the wingtip to the B attachment in place of the friction ring assembly."],
+    "fr":["Oreille de la Merlin avec une ligne jaune entre deux points cerclés sous les caissons extérieurs.","La ligne jaune relie l’oreille au point d’attache des B à la place du montage à anneau de friction."]
+  },
+  "spanpic": {
+    "width":1125, "height":693,
+    "en":["Underside of the Magnet with the span line crossing the arch, a purple arrow at the A’3 knot and eight lengths listed below.","The black line crosses the arch. The purple arrow marks the longer A’3 setting on the right side of the drawing."],
+    "fr":["Intrados de la Magnet avec une ligne traversant la voûte, une flèche violette sur le nœud A’3 et huit longueurs.","La ligne noire traverse la voûte. La flèche violette indique le réglage le plus long de la bride A’3 à droite du dessin."]
+  }
+}
