@@ -37,6 +37,6 @@ Présentez d’abord l’aile, ses usages et son comportement en vol. Pour propo
 
 The site uses Markdown, a small Node generator and a custom theme. It does not require Ruby. No repository name or domain is hardcoded.
 
-The Wiki workflow tests pull requests and deploys the default branch through GitHub Pages. The GitHub correction link appears when `GITHUB_REPOSITORY` is supplied by Actions.
+The Wiki workflow tests pull requests and deploys the default branch through GitHub Pages.
 
 [GitHub’s Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)

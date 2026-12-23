@@ -26,11 +26,15 @@ try {
       assert.deepEqual(info.broken,[],f)
       for(const link of info.links)assert(files.includes(link),f+' -> '+link)
       assert.equal(info.translated,f.startsWith('fr-')?f.slice(3):'fr-'+f)
-      if(!f.endsWith('contribute.html')){
+      const page=f.replace(/^fr-/,'').replace('.html','')
+      if(page==='contribute'){
+        assert.equal(await tab.locator('main a[href*="/issues/"], main .discussion, main .refs').count(),0)
+        assert.match(await tab.locator('article').innerText(),/Create pull request/)
+        assert.equal(await tab.locator('article a[href*="/tree/main/wiki/"]').count(),2)
+      }else{
         assert(await tab.locator('.discussion li a[href^="https://"]').count()>=2,f)
         if(!f.endsWith('index.html'))assert.equal(await tab.locator('.contents a[href="#discussions"]').count(),1,f)
       }
-      const page=f.replace(/^fr-/,'').replace('.html','')
       if(page==='index')assert.equal(await tab.locator('.topic[href$="kestrel-mixer.html"] small').innerText(),'Kestrel')
       const expected={kestrel:7,'kestrel-mixer':1,'merlin-line':1,'merlin-checks':2,'magnet-span':1}
       assert.equal(await tab.locator('figure.diagram').count(),expected[page]||0,f)

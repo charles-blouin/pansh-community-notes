@@ -1,19 +1,9 @@
 # Contribuer au wiki
 
-Une correction peut commencer par un lien et une phrase. Indiquez d’abord la fiche et l’affirmation concernées, puis ce que la source permet de vérifier.
+Pour proposer une modification, ouvrez une **pull request (PR)** directement sur GitHub.
 
-## Signaler une différence
-
-1. Identifiez le modèle, la surface et la version. Indiquez séparément la date de réception et la date de fabrication si elle est connue.
-2. Décrivez la pièce observée, l’état d’origine ou modifié et la configuration de barre. Pour une mesure, précisez les extrémités, la tension et les unités.
-3. Ajoutez le lien permanent de la publication, de l’image ou de la réponse. Pour une vidéo, indiquez le minutage. Masquez les données personnelles. Partagez seulement les images que vous avez le droit de publier.
-
-## Rédiger une fiche
-
-Commencez par décrire l’aile, ses usages et le principal compromis en vol. Pour une modification, précisez la pièce concernée, sa fonction et les tailles visées. Réservez les dates aux changements de matériel et aux références.
-
-Le concepteur Alexandre Jumel intervient sous le pseudonyme **funalex** sur les forums. Conservez le nom affiché dans chaque référence. Distinguez les caractéristiques du constructeur, les explications du concepteur et le ressenti des pratiquants. [@magdesign][@tlk][@fb]
-
-Une donnée chiffrée doit avoir une source à proximité. Ainsi, pour la [Magnet 15 m²](magnet-span.md), une valeur calculée sur LesFoilz reste une estimation. Elle ne figure pas sur le schéma du concepteur. [@spanmeasure][@spanpic]
-
-Les numéros entre crochets mènent aux références. Les flèches ramènent aux passages cités. Certaines discussions Facebook nécessitent une connexion.
+1. Connectez-vous à GitHub et ouvrez le dossier [wiki/fr](https://github.com/charles-blouin/pansh-wiki/tree/main/wiki/fr) ou [wiki/en](https://github.com/charles-blouin/pansh-wiki/tree/main/wiki/en), selon la langue de la page.
+2. Ouvrez le fichier Markdown à modifier, par exemple [magnet.md](https://github.com/charles-blouin/pansh-wiki/blob/main/wiki/fr/magnet.md). Cliquez sur le crayon **Edit this file**. Si GitHub vous propose de créer une copie du dépôt, cliquez sur **Fork this repository**.
+3. Modifiez le texte et vérifiez le résultat dans **Preview**.
+4. Cliquez sur **Commit changes…**, résumez votre modification et choisissez une nouvelle branche si GitHub vous le propose. Confirmez avec **Propose changes**.
+5. Vérifiez que la PR cible la branche `main` de `charles-blouin/pansh-wiki`. Cliquez sur **Create pull request**, donnez un titre à votre PR, expliquez la modification, puis confirmez avec **Create pull request**.

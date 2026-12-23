@@ -11,7 +11,6 @@ const out = '_site/'
 mkdirSync(out, {recursive:true})
 const figures=JSON.parse(read('wiki/figures.json'))
 for(const file of ['style.css','search.js','magnet.svg','kestrel.svg','merlin.svg',...Object.keys(figures).map(k=>'jumel-'+k+'.jpg')]) copyFileSync('assets/'+file,out+file)
-const repo = process.env.GITHUB_REPOSITORY
 const seen = {}
 for(const lang of ['en','fr']){
   const fr = lang==='fr'
@@ -76,7 +75,6 @@ for(const lang of ['en','fr']){
       }
       body+='</ol></section>'
     }
-    if(id==='contribute' && repo) body=`<p><a href="https://github.com/${esc(repo)}/issues/new/choose">${t('Submit a correction on GitHub','Proposer une correction sur GitHub')} ↗</a></p>`+body
 
     const nav=groups.map(([heading,links])=>`<h3>${heading}</h3>${Object.entries(links).map(([slug,name])=>`<a href="${url(slug)}" ${slug===id?'aria-current="page"':''}>${name}</a>`).join('')}`).join('')
     const cards=[
@@ -128,7 +126,7 @@ for(const lang of ['en','fr']){
 <h1>${title}</h1>
 ${home?`<p class="intro">${lead}</p><div class="cards">${cards}</div><h2>${t('Bridle notes','Fiches de bridage')}</h2>${highlights}`:`<article>${body}</article>`}
 ${further}
-<footer>${t('Independent of PANSH. Verify your exact kite and revision with the manufacturer before altering the bridle.','Wiki indépendant de PANSH. Avant de modifier le bridage, faites confirmer votre modèle et sa version par le fabricant.')} <a href="${url('contribute')}">${labels.contribute} →</a></footer>
+${id==='contribute'?'':`<footer>${t('Independent of PANSH. Verify your exact kite and revision with the manufacturer before altering the bridle.','Wiki indépendant de PANSH. Avant de modifier le bridage, faites confirmer votre modèle et sa version par le fabricant.')} <a href="${url('contribute')}">${labels.contribute} →</a></footer>`}
 </main></div></body></html>`
     writeFileSync(out+url(id),html)
   }
