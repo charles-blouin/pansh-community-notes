@@ -1,4 +1,9 @@
 {
+  "rockpulley": {
+    "ext":"png", "width":273, "height":159,
+    "en":["A pulley above the red end of the Rock bar, with a line running through it between two bar attachments.","The white line runs from A to C through the pulley. The B group and the outer A lines meet at the pulley."],
+    "fr":["Poulie au-dessus de la partie rouge de la barre de la Rock, entre deux points d’attache.","Le bout blanc relie A à C en passant dans la poulie. Les B et les A des oreilles se rejoignent sur la poulie."]
+  },
   "kcheck": {"width":556,"height":315,"en":["The upper A and Z connections align first. The two lower lines are tensioned and the upper B and C connections compared.","Jumel’s mixer check, read from left to right. The lower ends may sit at different heights."],"fr":["Alignement des A et Z en haut, mise en tension des deux lignes du bas et comparaison des B et C en haut.","Contrôle du mixer selon Jumel, de gauche à droite. Les extrémités du bas peuvent être décalées."]},
   "k6": {"width":1879,"height":913,"size":6,"en":["Pkite 6 m² bridle branches and individual line lengths.","Kestrel 6 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 6 m².","Kestrel 6 m² · Plan de bridage"]},
   "k8": {"width":1839,"height":791,"size":8,"en":["Pkite 8 m² bridle branches and individual line lengths.","Kestrel 8 m² · Bridle plan"],"fr":["Ramifications du bridage et longueurs des brides de la Pkite 8 m².","Kestrel 8 m² · Plan de bridage"]},

@@ -36,7 +36,9 @@ try {
         if(!f.endsWith('index.html'))assert.equal(await tab.locator('.contents a[href="#discussions"]').count(),1,f)
       }
       if(page==='index')assert.equal(await tab.locator('.topic[href$="kestrel-mixer.html"] small').innerText(),'Kestrel')
-      const expected={kestrel:7,'kestrel-mixer':1,'merlin-line':1,'merlin-checks':2,'magnet-span':1}
+      if(page==='index')assert.equal(await tab.locator('.card[href$="rock.html"]').count(),1)
+      if(page==='rock')assert.equal(await tab.locator('article tbody tr').count(),6)
+      const expected={kestrel:7,'kestrel-mixer':1,'merlin-line':1,'merlin-checks':2,'magnet-span':1,'rock-bridle':1}
       assert.equal(await tab.locator('figure.diagram').count(),expected[page]||0,f)
       if(page==='kestrel')for(const n of [6,8,10,12,15,18,21]){
         await tab.click('#plan-'+n+' summary')
@@ -46,7 +48,7 @@ try {
         const img=el.querySelector('img')
         return img.naturalWidth===Number(img.getAttribute('width')) && img.naturalHeight===Number(img.getAttribute('height')) && img.alt && img.src===img.parentElement.href && el.textContent.includes('Alexandre Jumel') && el.querySelector('figcaption a[href^="https:"]') && el.getBoundingClientRect().right<=innerWidth
       })),f+' diagram')
-      if(['fr-index.html','magnet.html','merlin.html','fr-merlin.html','merlin-line.html','kestrel.html','merlin-checks.html'].includes(f))await tab.screenshot({path:'.preview/'+width+f+'.png'})
+      if(['fr-index.html','magnet.html','merlin.html','fr-merlin.html','merlin-line.html','kestrel.html','merlin-checks.html','rock.html','fr-rock-bridle.html'].includes(f))await tab.screenshot({path:'.preview/'+width+f+'.png'})
     }
   }
   await tab.goto(root+'fr-index.html')

@@ -2,6 +2,10 @@
 
 [Alexandre Jumel’s videos](https://www.youtube.com/@jumelalexandre) cover the bridle and handling of each kite. The time links below follow YouTube’s automatic captions and may be a few seconds off.
 
+## Rock · 5 and 6.2 m²
+
+Nook Shop’s [Rock 5 and 6.2 m² video](https://www.youtube.com/watch?v=3GVP6Ox5Yns) shows the two largest [Rock](rock.md) sizes in lightweight fabric. [@rvideo][@rock]
+
 ## Magnet 8 m² · 20 November 2024
 
 - [0:33](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=33s) · Bridle layout and the role of the leading edge. [@magvideo]

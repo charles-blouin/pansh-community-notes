@@ -10,7 +10,8 @@ const esc = md.utils.escapeHtml
 const out = '_site/'
 mkdirSync(out, {recursive:true})
 const figures=JSON.parse(read('wiki/figures.json'))
-for(const file of ['style.css','search.js','magnet.svg','kestrel.svg','merlin.svg',...Object.keys(figures).map(k=>'jumel-'+k+'.jpg')]) copyFileSync('assets/'+file,out+file)
+const figureFile=key=>'jumel-'+key+'.'+(figures[key].ext??'jpg')
+for(const file of ['style.css','search.js','magnet.svg','kestrel.svg','merlin.svg','rock.svg',...Object.keys(figures).map(figureFile)]) copyFileSync('assets/'+file,out+file)
 const seen = {}
 for(const lang of ['en','fr']){
   const fr = lang==='fr'
@@ -21,6 +22,7 @@ for(const lang of ['en','fr']){
     ['Magnet',{magnet:t('Design and flight','Conception et vol'),'magnet-z':t('Z bridles','Brides Z'),'magnet-span':t('Span line','Ligne d’envergure')}],
     ['Kestrel',{kestrel:t('Design and flight','Conception et vol'),'kestrel-mixer':t('Mixer and trim','Mixer et réglages')}],
     ['Merlin',{merlin:t('Design and flight','Conception et vol'),'merlin-mixer':t('Mixer and trim','Mixer et réglages'),'merlin-checks':t('Pigtail & B stopper','Pigtail et butée des B'),'merlin-line':t('Horizontal line','Ligne horizontale')}],
+    ['Rock',{rock:t('Parawing','Parawing'),'rock-bridle':t('Bridle and pulley','Bridage et poulie')}],
     [t('Community','Communauté'),{contribute:t('Contribute','Contribuer')}]
   ]
   const labels = Object.assign({}, ...groups.map(g=>g[1]))
@@ -30,7 +32,7 @@ for(const lang of ['en','fr']){
     const model = groups.find(([,links])=>id in links)[0]
     const raw = home ? '' : read(`wiki/${lang}/${id}.md`)
     const refs = new Map()
-    const title = home ? t('Pansh kite guide','Guide des ailes Pansh') : raw.match(/^# (.+)/)[1]
+    const title = home ? t('Pansh kites and parawings','Guide des ailes Pansh') : raw.match(/^# (.+)/)[1]
     const rows = raw.split('\n')
     for (let i=0;i<rows.length;i++) {
       if (/^\| /.test(rows[i]) && !rows[i+1]?.startsWith('|---')) assert.match(rows[i],/\[@\w+\]/,id+' missing source '+rows[i])
@@ -43,10 +45,10 @@ for(const lang of ['en','fr']){
       .replace(/<p>{{figure:(\w+)}}<\/p>/g,(_,key)=>{
         const {width,height,size}=figures[key]
         const [alt,caption]=figures[key][lang]
-        const file='jumel-'+key+'.jpg'
+        const file=figureFile(key)
         const source=sources[key]
         assert(source.title.startsWith('Alexandre Jumel'))
-        const credit=key==='kcheck'?'LesFoilz':'PANSH Kite, Facebook'
+        const credit=new URL(source.url).hostname.endsWith('lesfoilz.com')?'LesFoilz':'PANSH Kite, Facebook'
         const fig=`<figure class="diagram${width>450?' wide':''}"><a class="enlarge" href="${file}" target="_blank" rel="noopener"><img src="${file}" width="${width}" height="${height}" alt="${esc(alt)}"><span>${t('Open full size','Voir en grand')} ↗</span></a>
           <figcaption>${esc(caption)} [@${key}]<small>Alexandre Jumel · <a href="${esc(source.url)}">${credit} ↗</a></small></figcaption></figure>`
         return size?`<details class="plan" id="plan-${size}"><summary>Kestrel ${size} m²</summary>${fig}</details>`:fig
@@ -80,9 +82,11 @@ for(const lang of ['en','fr']){
     const cards=[
       ['Magnet',t('Drift, hydrofoiling and waves','Drift, kitefoil et vagues')],
       ['Kestrel',t('Freeride, turns and glide','Freeride, virages et plané')],
-      ['Merlin',t('Speed, upwind sailing and jumping','Vitesse, remontée au vent et saut')]
+      ['Merlin',t('Speed, upwind sailing and jumping','Vitesse, remontée au vent et saut')],
+      ['Rock',t('Parawing for downwind foiling','Parawing pour le foil en downwind')]
     ].map(([key,description])=>`<a class="card" href="${url(key.toLowerCase())}"><img src="${key.toLowerCase()}.svg" alt=""><div><span>↗</span><strong>${key}</strong>${description}</div></a>`).join('')
     const topics=[
+      ['rock-bridle',t('Optional pulley','Poulie en option')],
       ['kestrel-mixer',t('Reference points','Points de référence')],
       ['merlin-mixer',t('B and Z lines','Brides B et Z')],
       ['merlin-checks',t('Bar reach and travel','Position et course')],
@@ -111,8 +115,8 @@ for(const lang of ['en','fr']){
     }
     const other=fr?'en':'fr'
     const status=topics.find(([slug])=>slug===id)?.[1]
-    const lead = t('Flight characteristics, dimensions and bridle modifications for the Pansh Magnet, Kestrel and Merlin.',
-      'Comportement en vol, dimensions et modifications du bridage des Pansh Magnet, Kestrel et Merlin.')
+    const lead = t('Flight characteristics, dimensions and bridle modifications for the Magnet, Kestrel, Merlin and Rock.',
+      'Comportement en vol, dimensions et modifications du bridage des Magnet, Kestrel, Merlin et Rock.')
     const html=`<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(heading)} · Pansh Community Wiki</title><link rel="alternate" hreflang="${other}" href="${url(id,other)}">

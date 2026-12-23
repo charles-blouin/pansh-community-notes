@@ -14,6 +14,10 @@ Depuis les premières livraisons de [Magnet](magnet.md) et de [Merlin](merlin.md
 
 La [Kestrel](kestrel.md) existe en version standard et en version Extreme Light (EL). Pansh propose la version EL en 12, 15, 18 et 21 m² avec un tissu de 30 g/m² sur les deux faces. Sur les plans de bridage d’Alexandre Jumel, **Pkite** désigne la Kestrel et **Ukite** la Hawk. [@kstandard][@kel][@kpost]
 
+## Rock
+
+La [Rock PRO](rock.md) utilise un tissu plus léger que la version standard. Les deux ont un bridage fixe. La présence d’une [poulie au-dessus de la barre](rock-bridle.md) indique une modification. [@rock][@rdesign][@rockpulley]
+
 ## Merlin
 
 | Repère | Interprétation |

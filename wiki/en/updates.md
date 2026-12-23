@@ -14,6 +14,10 @@ Pansh has changed several bridle fittings since the first [Magnet](magnet.md) an
 
 The [Kestrel](kestrel.md) comes in standard and Extreme Light (EL) versions. Pansh lists the EL in 12, 15, 18 and 21 m² with 30 g/m² fabric on both surfaces. In Alexandre Jumel’s bridle drawings, **Pkite** identifies the Kestrel and **Ukite** identifies the Hawk. [@kstandard][@kel][@kpost]
 
+## Rock
+
+The [Rock PRO](rock.md) uses lighter fabric than the Standard. Both have a fixed bridle. A [pulley above the bar](rock-bridle.md) indicates a modification. [@rock][@rdesign][@rockpulley]
+
 ## Merlin
 
 | Feature | Interpretation |

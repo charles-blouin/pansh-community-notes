@@ -2,6 +2,10 @@
 
 [Les vidéos d’Alexandre Jumel](https://www.youtube.com/@jumelalexandre) présentent le bridage et le comportement des ailes. Les minutages proviennent des sous-titres automatiques de YouTube et peuvent être légèrement décalés.
 
+## Rock · 5 et 6,2 m²
+
+La [vidéo de Nook Shop](https://www.youtube.com/watch?v=3GVP6Ox5Yns) présente les deux plus grandes tailles de la [Rock](rock.md), 5 et 6,2 m², en tissu léger. [@rvideo][@rock]
+
 ## Magnet 8 m² · 20 novembre 2024
 
 - [0:33](https://www.youtube.com/watch?v=rXRbAcxVPVQ&t=33s) · Architecture du bridage et rôle du bord d’attaque. [@magvideo]

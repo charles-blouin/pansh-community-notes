@@ -1,5 +1,7 @@
 {
   "pages": {
+    "rock":["r45","r5","rdesign"],
+    "rock-bridle":["rheight","rfrap","rrows"],
     "kestrel":["tlk","mer15","kpost"],
     "kestrel-mixer":["kcheck","ktrim","kpost"],
     "index": [
@@ -53,6 +55,12 @@
     ]
   },
   "threads": {
+  "r45": ["Gybing on the 4 and 5 m²","One rider compares a 4 m² Standard and a 5 m² PRO in different winds.","Jibes en 4 et 5 m²","Un même pilote compare sa 4 m² standard et sa 5 m² PRO dans des vents différents."],
+  "r5": ["5 m² PRO water relaunch","An early owner describes how the wet canopy lifted off the water.","Redécollage de la 5 m² PRO","Un des premiers propriétaires décrit le comportement de la voile mouillée."],
+  "rdesign": ["Why the Rock has stiff battens","Jumel discusses folding, twist and the choice of a fixed bridle.","Pourquoi des joncs rigides ?","Jumel revient sur le pliage, le vrillage et le choix du bridage fixe."],
+  "rheight": ["Pulley height and hand clearance","Djiji describes the space left for a hand above the bar after the conversion.","Hauteur de poulie et passage de la main","Djiji décrit la place qui reste au-dessus de la barre après la modification."],
+  "rfrap": ["Three Rocks with pulleys","A rider reports on depower and asks about replacing the thin front lines.","Trois Rock équipées de poulies","Un pilote décrit le depower et envisage de remplacer les suspentes avant par des lignes plus grosses."],
+  "rrows": ["Bridle rows and bar attachments","Owners compare the branches at the canopy with the groups at the bar.","Rangées de brides et attaches de barre","Des propriétaires comparent les ramifications côté voile aux groupes de suspentes côté barre."],
     "kpost":["Kestrel and Hawk bridle plans","Jumel explains the model names and why measured lines can differ from the drawings.","Plans de bridage Kestrel et Hawk","Jumel précise les noms des modèles et les raisons des écarts entre mesures et plans."],
     "kcheck":["Which ends should line up?","The designer illustrates the mixer reference points and the role of the floating pulley.","Quelles extrémités aligner ?","Le concepteur illustre les repères du mixer et le rôle de la poulie libre."],
     "ktrim":["Reading the crease in flight","How canopy shape, bar pressure and upwind angle help distinguish B and Z trim issues.","Lire le pli en vol","Forme du profil, pression en barre et cap donnent des indices sur le réglage des B et des Z."],

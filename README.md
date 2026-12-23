@@ -1,10 +1,10 @@
 # Pansh Community Wiki
 
-Independent English and French reference for Magnet, Kestrel and Merlin owners. No affiliation with PANSH. Confirm any rigging change with the manufacturer for your specific revision.
+Independent English and French reference for Magnet, Kestrel, Merlin and Rock owners. No affiliation with PANSH. Confirm any rigging change with the manufacturer for your specific revision.
 
 [Read the wiki](https://charles-blouin.github.io/pansh-wiki/) · [Version française](https://charles-blouin.github.io/pansh-wiki/fr-index.html) · [Suggest a correction](https://github.com/charles-blouin/pansh-wiki/issues/new/choose)
 
-The photographs and technical drawings named `jumel-*.jpg` are by Alexandre Jumel. Individual figures link to the originals in PANSH Kite or LesFoilz. The wiki does not grant a licence to reuse these images.
+The photographs and technical drawings named `jumel-*` are by Alexandre Jumel. Individual figures link to the originals in PANSH Kite or LesFoilz. The wiki does not grant a licence to reuse these images.
 
 ## Local preview / Aperçu local
 
