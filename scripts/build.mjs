@@ -2,14 +2,14 @@ import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs'
 import MarkdownIt from 'markdown-it'
 import assert from 'node:assert/strict'
 const read = path => readFileSync(path, 'utf8').replace(/\r/g,'')
-const sources = JSON.parse(read('wiki/sources.json'))
+const sources = JSON.parse(read('notes/sources.json'))
 for (const s of Object.values(sources)) s.title=s.title.replace(/^funalex · /,'Alexandre Jumel (funalex) · ')
-const discussions = JSON.parse(read('wiki/discussions.json'))
+const discussions = JSON.parse(read('notes/discussions.json'))
 const md = new MarkdownIt()
 const esc = md.utils.escapeHtml
 const out = '_site/'
 mkdirSync(out, {recursive:true})
-const figures=JSON.parse(read('wiki/figures.json'))
+const figures=JSON.parse(read('notes/figures.json'))
 const figureFile=key=>'jumel-'+key+'.'+(figures[key].ext??'jpg')
 for(const file of ['style.css','search.js','magnet.svg','kestrel.svg','merlin.svg','rock.svg',...Object.keys(figures).map(figureFile)]) copyFileSync('assets/'+file,out+file)
 const seen = {}
@@ -18,7 +18,7 @@ for(const lang of ['en','fr']){
   const t = (a,b) => fr ? b : a
   const url = (id,l=lang) => (l==='fr'?'fr-':'')+id+'.html'
   const groups = [
-    ['Wiki',{index:t('Home','Accueil'),updates:t('Equipment versions','Versions du matériel'),videos:t('Video guide','Vidéos techniques')}],
+    ['Community Notes',{index:t('Home','Accueil'),updates:t('Equipment versions','Versions du matériel'),videos:t('Video guide','Vidéos techniques')}],
     ['Magnet',{magnet:t('Design and flight','Conception et vol'),'magnet-z':t('Z bridles','Brides Z'),'magnet-span':t('Span line','Ligne d’envergure')}],
     ['Kestrel',{kestrel:t('Design and flight','Conception et vol'),'kestrel-mixer':t('Mixer and trim','Mixer et réglages')}],
     ['Merlin',{merlin:t('Design and flight','Conception et vol'),'merlin-mixer':t('Mixer and trim','Mixer et réglages'),'merlin-checks':t('Pigtail & B stopper','Pigtail et butée des B'),'merlin-line':t('Horizontal line','Ligne horizontale')}],
@@ -30,7 +30,7 @@ for(const lang of ['en','fr']){
   for(const id of Object.keys(labels)){
     const home = id==='index'
     const model = groups.find(([,links])=>id in links)[0]
-    const raw = home ? '' : read(`wiki/${lang}/${id}.md`)
+    const raw = home ? '' : read(`notes/${lang}/${id}.md`)
     const refs = new Map()
     const title = home ? t('Pansh kites and parawings','Guide des ailes Pansh') : raw.match(/^# (.+)/)[1]
     const rows = raw.split('\n')
@@ -119,18 +119,18 @@ for(const lang of ['en','fr']){
       'Comportement en vol, dimensions et modifications du bridage des Magnet, Kestrel, Merlin et Rock.')
     const html=`<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(heading)} · Pansh Community Wiki</title><link rel="alternate" hreflang="${other}" href="${url(id,other)}">
+<title>${esc(heading)} · Pansh Community Notes</title><link rel="alternate" hreflang="${other}" href="${url(id,other)}">
 <link rel="stylesheet" href="style.css"><script defer src="${lang}.js"></script><script defer src="search.js"></script></head>
 <body><header><div class="bar"><button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
-<a class="brand" href="${url('index')}"><svg viewBox="0 0 48 42" width="40" aria-hidden="true"><path fill="#09796c" d="M1 33Q11 -4 47 5L37 15Q15 10 1 33"/><path fill="#f18a4b" d="M8 33Q21 14 37 19L29 27Q17 24 8 33"/></svg>Pansh <span>Community Wiki</span></a>
-<div class="search"><input type="search" id="query" placeholder="${t('Search the wiki…','Rechercher dans le wiki…')}" aria-label="${t('Search','Rechercher')}" autocomplete="off"><kbd>/</kbd><div id="results" hidden aria-live="polite"></div></div>
+<a class="brand" href="${url('index')}"><svg viewBox="0 0 48 42" width="40" aria-hidden="true"><path fill="#09796c" d="M1 33Q11 -4 47 5L37 15Q15 10 1 33"/><path fill="#f18a4b" d="M8 33Q21 14 37 19L29 27Q17 24 8 33"/></svg>Pansh <span>Community Notes</span></a>
+<div class="search"><input type="search" id="query" placeholder="${t('Search the notes…','Rechercher dans les notes…')}" aria-label="${t('Search','Rechercher')}" autocomplete="off"><kbd>/</kbd><div id="results" hidden aria-live="polite"></div></div>
 <a class="lang" lang="${other}" href="${url(id,other)}">${t('Français','English')} ⇄</a></div></header>
 <div class="layout"><nav id="nav">${nav}</nav><main>
-<div class="eyebrow">${home?t('Independent community wiki','Wiki communautaire indépendant'):`<a href="${url('index')}">${labels.index}</a> &nbsp; / &nbsp; ${model}${status?' &nbsp; / &nbsp; '+status:''}`}</div>
+<div class="eyebrow">${home?t('Independent community project','Projet communautaire indépendant'):`<a href="${url('index')}">${labels.index}</a> &nbsp; / &nbsp; ${model}${status?' &nbsp; / &nbsp; '+status:''}`}</div>
 <h1>${title}</h1>
 ${home?`<p class="intro">${lead}</p><div class="cards">${cards}</div><h2>${t('Bridle notes','Fiches de bridage')}</h2>${highlights}`:`<article>${body}</article>`}
 ${further}
-${id==='contribute'?'':`<footer>${t('Independent of PANSH. Verify your exact kite and revision with the manufacturer before altering the bridle.','Wiki indépendant de PANSH. Avant de modifier le bridage, faites confirmer votre modèle et sa version par le fabricant.')} <a href="${url('contribute')}">${labels.contribute} →</a></footer>`}
+${id==='contribute'?'':`<footer>${t('Independent of PANSH. Verify your exact kite and revision with the manufacturer before altering the bridle.','Site indépendant de PANSH. Avant de modifier le bridage, faites confirmer votre modèle et sa version par le fabricant.')} <a href="${url('contribute')}">${labels.contribute} →</a></footer>`}
 </main></div></body></html>`
     writeFileSync(out+url(id),html)
   }

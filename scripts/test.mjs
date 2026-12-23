@@ -16,6 +16,8 @@ try {
     for(const f of pages){
       await tab.goto(root+f)
       const info=await tab.evaluate(()=>({
+        title:document.title,
+        brand:document.querySelector('.brand').textContent,
         overflow:document.documentElement.scrollWidth>innerWidth,
         unresolved: /\[@|\{\{/.test(document.body.innerText),
         broken:[...document.links].filter(a=>a.getAttribute('href').startsWith('#')&&!document.getElementById(a.hash.slice(1))).map(a=>a.hash),
@@ -23,6 +25,8 @@ try {
         translated:document.querySelector('.lang').getAttribute('href')
       }))
       assert(!info.overflow && !info.unresolved,f+' at '+width)
+      assert.equal(info.brand.trim(),'Pansh Community Notes',f)
+      assert(info.title.endsWith(' · Pansh Community Notes'),f)
       assert.deepEqual(info.broken,[],f)
       for(const link of info.links)assert(files.includes(link),f+' -> '+link)
       assert.equal(info.translated,f.startsWith('fr-')?f.slice(3):'fr-'+f)
@@ -30,7 +34,7 @@ try {
       if(page==='contribute'){
         assert.equal(await tab.locator('main a[href*="/issues/"], main .discussion, main .refs').count(),0)
         assert.match(await tab.locator('article').innerText(),/Create pull request/)
-        assert.equal(await tab.locator('article a[href*="/tree/main/wiki/"]').count(),2)
+        assert.equal(await tab.locator('article a[href^="https://github.com/charles-blouin/pansh-community-notes/tree/main/notes/"]').count(),2)
       }else{
         assert(await tab.locator('.discussion li a[href^="https://"]').count()>=2,f)
         if(!f.endsWith('index.html'))assert.equal(await tab.locator('.contents a[href="#discussions"]').count(),1,f)
