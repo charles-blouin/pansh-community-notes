@@ -15,7 +15,7 @@ Les quatre dessins SVG reprennent la forme et les couleurs des ailes visibles da
 | Model / Modèle | Reference / Source |
 | --- | --- |
 | Magnet | Alexandre Jumel · [Magnet 8 m²](https://www.youtube.com/watch?v=rXRbAcxVPVQ) · [Video thumbnail / Vignette](https://i.ytimg.com/vi/rXRbAcxVPVQ/hqdefault.jpg) |
-| Kestrel | Pansh Kite Europe · [Kestrel on the beach / Kestrel sur la plage](https://panshkite.fr/3867-large_default/kestrel.jpg) |
+| Kestrel | PANSH · [In flight / En vol](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1723811349.jpg) · [Orange canopy / Voilure orange](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1672439437.jpg) |
 | Merlin | PANSH · [In flight / En vol](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1775762324.jpg) · [Panel layout / Panneaux](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1775796828.jpg) |
 | Rock | PANSH · [Inflated wing and bar / Aile gonflée et barre](https://www.panshkite.com/syssite/home/shop/1/pictures/newsimg/1759517735.jpg) |
 
